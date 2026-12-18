@@ -1,0 +1,75 @@
+{
+  "name": "daily_checkin",
+  "description": "Launch target app, wait for foreground, dismiss splash if needed, run XiaoAi Copilot daily check-in with stand-in preset, and capture final state.",
+  "vars": {
+    "target_pkg": "com.example.checkin",
+    "target_name": "示例签到应用",
+    "stand_in_preset": "qunar",
+    "goal": "在当前页面找到签到入口并完成今日签到",
+    "launch_wait_sec": 1.5,
+    "timeout_ms": 45000
+  },
+  "defaults": {
+    "retries": 1,
+    "retry_delay": 1.0,
+    "on_error": "stop"
+  },
+  "steps": [
+    {
+      "id": "open_app",
+      "type": "launch",
+      "pkg": "${target_pkg}",
+      "clear_task": false
+    },
+    {
+      "id": "wait_app_ready",
+      "type": "wait_fg",
+      "pkg": "${target_pkg}",
+      "timeout": 12,
+      "interval": 0.5
+    },
+    {
+      "id": "settle_splash",
+      "type": "wait",
+      "seconds": "${launch_wait_sec}"
+    },
+    {
+      "id": "dismiss_popup",
+      "type": "tap",
+      "nx": 0.9,
+      "ny": 0.1,
+      "retries": 0,
+      "on_error": "continue"
+    },
+    {
+      "id": "scroll_feed",
+      "type": "swipe",
+      "nx1": 0.5,
+      "ny1": 0.75,
+      "nx2": 0.5,
+      "ny2": 0.35,
+      "duration_ms": 300,
+      "on_error": "continue"
+    },
+    {
+      "id": "run_checkin_copilot",
+      "type": "copilot",
+      "goal": "${goal}",
+      "target_pkg": "${target_pkg}",
+      "target_name": "${target_name}",
+      "preset": "${stand_in_preset}",
+      "block_escape": true,
+      "launch_target_first": false,
+      "timeout_ms": "${timeout_ms}",
+      "retries": 1
+    },
+    {
+      "id": "capture_result",
+      "type": "observe",
+      "format": "jpeg",
+      "quality": 80,
+      "scale": 0.5,
+      "on_error": "continue"
+    }
+  ]
+}

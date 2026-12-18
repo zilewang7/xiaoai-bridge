@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小爱桥接工作台</string>
+    <string name="nav_dashboard">总览</string>
+    <string name="nav_tasks">任务</string>
+    <string name="nav_playground">试验台</string>
+    <string name="nav_logs">日志</string>
+
+    <string name="dashboard_title">服务总览</string>
+    <string name="tasks_title">自动化任务</string>
+    <string name="playground_title">双引擎试验台</string>
+    <string name="logs_title">日志与设置</string>
+
+    <string name="status_online">在线运行</string>
+    <string name="status_offline">未连接</string>
+    <string name="status_checking">检测中…</string>
+    <string name="status_running">执行中…</string>
+
+    <string name="btn_refresh">刷新状态</string>
+    <string name="btn_sync_root">Root 同步</string>
+    <string name="btn_edit_token">手动编辑</string>
+    <string name="btn_copy_token">复制 Token</string>
+    <string name="btn_copy_cli">复制 CLI 命令</string>
+    <string name="btn_restart_xiaoai">重启超级小爱</string>
+    <string name="btn_stop_copilot">急停 Copilot</string>
+
+    <string name="btn_import_sample">导入示例</string>
+    <string name="btn_new_task">新建任务</string>
+    <string name="btn_add_step">添加步骤</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_run_now">立即运行</string>
+    <string name="btn_stop">急停</string>
+    <string name="btn_pick_app">选择应用</string>
+
+    <string name="btn_check_fg">查询前台</string>
+    <string name="btn_screenshot">系统截屏</string>
+    <string name="btn_key_back">返回</string>
+    <string name="btn_key_home">主页</string>
+    <string name="btn_key_recents">多任务</string>
+
+    <string name="btn_copy_logs">复制日志</string>
+    <string name="btn_clear_logs">清空</string>
+    <string name="btn_save_settings">保存配置</string>
+</resources>

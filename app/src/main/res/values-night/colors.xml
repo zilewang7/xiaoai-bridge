@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="status_ok_bg">#163322</color>
+    <color name="status_ok_fg">#81C995</color>
+
+    <color name="status_run_bg">#162944</color>
+    <color name="status_run_fg">#8AB4F8</color>
+
+    <color name="status_warn_bg">#3A2A12</color>
+    <color name="status_warn_fg">#FDD663</color>
+
+    <color name="status_err_bg">#3E1A1A</color>
+    <color name="status_err_fg">#F28B82</color>
+
+    <color name="status_neutral_bg">#2A2C30</color>
+    <color name="status_neutral_fg">#BDC1C6</color>
+
+    <color name="code_bg">#1C1F24</color>
+    <color name="code_fg">#E2E8F0</color>
+</resources>
